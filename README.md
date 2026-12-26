@@ -1,8 +1,16 @@
 # Credit Risk Lab
 
-[![Checks](https://github.com/amoshu121/credit-risk-lab/actions/workflows/checks.yml/badge.svg)](https://github.com/amoshu121/credit-risk-lab/actions/workflows/checks.yml)
+Compare eight classifiers on the same group of customers. Inspect how their rankings change when you give each rating class equal weight.
 
-Compare eight classifiers on a monthly panel, then inspect drift and group-level score distributions. The example generates **240 fictional customers across eight months** from a fixed seed. No customer files are included.
+**[▶ Explore the benchmark](https://amoshu121.github.io/credit-risk-lab/)**　 · 　[Quick start](#run-the-experiment)　 · 　[Features](src/credit_risk_engine/features.py)　 · 　[Checks](https://github.com/amoshu121/credit-risk-lab/actions/workflows/checks.yml)
+
+[![Model scores on the same 48 validation customers](docs/preview.png)](https://amoshu121.github.io/credit-risk-lab/)
+
+*The interactive chart uses the saved scores from a run on 240 fictional customers across eight months.*
+
+### What changes with the metric?
+
+Logistic regression led on macro F1 (**0.798**), just ahead of Extra Trees (**0.790**). With only 48 validation customers, a few predictions can change the ranking. Use the selector to compare the same eight models under different metrics.
 
 ## Run the experiment
 
